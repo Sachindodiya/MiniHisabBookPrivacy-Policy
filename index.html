@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mini Hisab Book</title>
+  <style>
+    :root {
+      --purple: #6A11CB;
+      --purple-soft: #F3ECFF;
+      --bg: #F7F8FA;
+      --card: #FFFFFF;
+      --text: #202124;
+      --muted: #5F6368;
+      --border: #E8EAED;
+      --green: #15803D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #6A11CB 0%, #8E2DE2 100%);
+      color: #fff;
+      padding: 28px 20px 24px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    nav a.active {
+      background: #fff;
+      color: var(--purple);
+    }
+    main {
+      padding: 24px 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: var(--purple);
+    }
+    p, li {
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 8px 16px 36px;
+    }
+    a.link {
+      color: var(--purple);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p>Mini Hisab Book (com.minihisabbook.app) &bull; Last Updated: 25 December 2026</p>
+      <nav>
+        <a href="index.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card">
+        <h2>1. Introduction</h2>
+        <p>Mini Hisab Book ("the App") is a personal and small-business Udhar-Jama ledger application for Android. We respect your privacy and are committed to being transparent about how your information is stored, processed, and protected. By using Mini Hisab Book, you agree to the practices described in this Privacy Policy.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Local Ledger Storage on Your Device</h2>
+        <p>All customer names, mobile numbers, Jama and Udhar transaction amounts, notes, deleted entry history, and attached receipt photos or PDFs are stored locally inside your device's private application database and storage directory. Mini Hisab Book works offline without requiring a developer-hosted account or cloud database. We do not upload your accounting or ledger records to our servers.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Optional Google Drive Backup</h2>
+        <p>If you choose to connect your Google Account for backup, the App requests only the restricted Google Drive application data scope (<code>https://www.googleapis.com/auth/drive.appdata</code>). Backups are encrypted using AES-256-GCM and stored strictly inside your own Google Drive <code>appDataFolder</code>. The App cannot read, modify, or delete any other files in your Google Drive. When Daily Auto-Backup is enabled, the App schedules automatic backup after 5:00 AM when internet connectivity is available and keeps only the latest verified backup copy. To support passwordless cross-device restore, the backup encryption key is also stored inside your same Google Drive <code>appDataFolder</code>; therefore, anyone with OAuth access to your Google account's <code>appDataFolder</code> could decrypt those backups. You can disconnect your Google Account anytime from Settings &gt; Google Drive Backup.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Offline Backup &amp; Free Plan Usage Data</h2>
+        <p>You can manually export and restore a local <code>.zip</code> backup file (or restore legacy <code>.json</code> backups) via Settings &gt; Backup Data (Offline). Backups include your customers, transactions, deleted entry history, attached photos/PDFs, and your free-plan usage counters (unlocked entries, used entries, and last unlock date) so that your usage state remains accurate when restoring onto a new device.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Analytics &amp; Crash Diagnostics</h2>
+        <p>Mini Hisab Book uses Firebase Analytics and Firebase Crashlytics (provided by Google) to understand general app stability, performance, crash reports, and anonymous usage metrics such as daily active users. Customer names, phone numbers, ledger entries, transaction amounts, notes, and receipt attachments are NEVER sent to Firebase Analytics or Firebase Crashlytics.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Permissions We Use</h2>
+        <ul>
+          <li><strong>Contacts (READ_CONTACTS — Optional):</strong> Requested only when you open the Contacts tab to view and import customer names and phone numbers locally into your ledger.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS — Optional on Android 13+):</strong> Used only to send gentle reminders if Google Drive backup is not connected or no backup has been saved yet.</li>
+          <li><strong>Network State (ACCESS_NETWORK_STATE):</strong> Used to check internet availability for optional Google Drive backup and Google Play Billing.</li>
+          <li><strong>Photo Picker &amp; Documents (No Broad Storage Permission):</strong> Used only when you attach a receipt photo/PDF to an entry or export/restore a local backup file.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Exports, Sharing &amp; Third-Party Apps</h2>
+        <p>PDF statements, Excel (.xlsx) workbooks, local backup files, and WhatsApp or SMS payment reminders are generated locally on your device and shared only with the recipient or application you explicitly choose.</p>
+      </div>
+
+      <div class="card">
+        <h2>8. Google Play Subscriptions</h2>
+        <p>Optional paid subscriptions (Monthly and Yearly Pro plans) are processed exclusively by Google Play Billing. Mini Hisab Book does not collect, process, or store your credit card, debit card, UPI ID, or bank account information.</p>
+      </div>
+
+      <div class="card">
+        <h2>9. Data Deletion &amp; Your Control</h2>
+        <p>You can edit or delete any customer or transaction entry directly in the App, disconnect Google Drive at any time, or uninstall the App to remove local on-device data. Disconnecting Google Drive does not delete existing backups inside your Google Drive; you can manage Google app access directly from your Google Account settings.</p>
+      </div>
+
+      <div class="card">
+        <h2>10. Children's Privacy</h2>
+        <p>Mini Hisab Book is intended for business owners and general adult users. It is not directed toward children under 13 years of age, and we do not knowingly collect personal information from children.</p>
+      </div>
+
+      <div class="card">
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updated version will be published with a revised "Last Updated" date.</p>
+      </div>
+
+      <div class="card">
+        <h2>12. Contact Us</h2>
+        <p>If you have any questions or concerns about this Privacy Policy, please contact us at <a class="link" href="mailto:2023sachind@gmail.com">2023sachind@gmail.com</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Mini Hisab Book &bull; Package: com.minihisabbook.app
+  </footer>
+</body>
+</html>
